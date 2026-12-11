@@ -2,3 +2,31 @@
 .DS_Store
 .DS_Store?
 **/.vscode
+
+# Python virtual environments
+.*_env/
+.venv/
+venv/
+
+# Python package metadata
+*.egg-info/
+__pycache__/
+*.py[cod]
+
+# Build artifacts
+build/
+dist/
+
+# Experiment outputs
+logs/
+work_dirs/
+adv_images/
+ares_transfer_attacks/
+
+# Model weights
+*.pth
+*.pt
+
+# Logs
+*.log
+*.whl

@@ -1,0 +1,17 @@
+
+Currently Loaded Modules:
+  1) CCconfig            5) gcc/12.3         (t)   9) pmix/4.2.4           13) aocl-blas/5.1                       17) gdrcopy/2.3.1        21) cuda/12.2         (t)
+  2) gentoo/2023   (S)   6) hwloc/2.9.1           10) ucc/1.2.0            14) aocl-lapack/5.1                     18) ucx-cuda/1.14.1      22) ipykernel/2026a
+  3) StdEnv/2023   (S)   7) ucx/1.14.1            11) openmpi/4.1.5   (m)  15) python/3.11 -> python/3.11.5 (t)    19) nccl/2.18.3     (t)  23) scipy-stack/2026a (math)
+  4) gcccore/.12.3 (H)   8) libfabric/1.18.0      12) flexiblas/3.3.1      16) cudacore/.12.2.2             (H,t)  20) ucc-cuda/1.2.0       24) opencv/4.11.0     (vis)
+
+  Where:
+   H:     Hidden Module
+   S:     Module is Sticky, requires --force to unload or purge
+   m:     MPI implementations / Implémentations MPI
+   math:  Mathematical libraries / Bibliothèques mathématiques
+   t:     Tools for development / Outils de développement
+   vis:   Visualisation software / Logiciels de visualisation
+
+ 
+
